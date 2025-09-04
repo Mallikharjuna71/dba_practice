@@ -1,0 +1,13 @@
+resources:
+  pipelines:
+    pipeline_dlt_orders_pipeline:
+      name: dlt_orders_pipeline
+      libraries:
+        - notebook:
+            path: ../notebooks/Untitled
+              Notebook 2025-09-04 11_47_22.py
+      schema: bronze
+      development: true
+      photon: true
+      catalog: aws-dms
+      serverless: true
