@@ -1,7 +1,7 @@
-# targets:
-#   qa:
-#     permissions:
-#       - group_name: de_gr
-#         ACCESS: CAN_RUN
-#       - group_name: de_gr
-#         ACCESS: CAN_VIEW
+targets:
+  qa:
+    permissions:
+      - group_name: de_gr
+        level: CAN_RUN
+      - group_name: de_gr
+        level: CAN_VIEW

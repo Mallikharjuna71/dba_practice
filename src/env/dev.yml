@@ -1,7 +1,7 @@
 targets:
   dev:
-    # permissions:
-    #   - group_name: de_gr
-    #     ACCESS: CAN_MANAGE
+    permissions:
+      - group_name: de_gr
+        level: CAN_MANAGE
     presets:
       name_prefix: (dev ${workspace.current_user.short_name})
